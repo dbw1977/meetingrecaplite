@@ -1,0 +1,9 @@
+__pycache__/
+*.py[oc]
+.DS_Store
+*.wav
+*.m4a
+*.aac
+*.mp3
+*.mp4
+config.json
